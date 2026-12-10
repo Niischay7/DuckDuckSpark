@@ -1,4 +1,6 @@
-# MapReduce vs Apache Spark vs DuckDB: Choosing the Right Big-Data Tool
+# Duck, Duck, Spark
+
+### MapReduce vs Apache Spark vs DuckDB: Choosing the Right Big-Data Tool
 
 A controlled experiment that solves the same analytical tasks on **NYC Yellow Taxi data (Jan 2026)** with three systems:
 **MapReduce** (`mrjob`), **Apache Spark** (PySpark, local mode) and **DuckDB** (embedded SQL). It measures wall-clock time, inspects execution plans (map/shuffle boundaries, Spark physical plans, DuckDB `EXPLAIN`) and reasons about *which tool fits which workload*, without relying on claims like "Spark is faster".
